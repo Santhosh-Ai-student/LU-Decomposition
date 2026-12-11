@@ -47,8 +47,9 @@ print(Solution)
 
 ## Output:
 ![lu decomposition]()
-<img width="898" height="772" alt="image" src="https://github.com/user-attachments/assets/23efaca1-6bb4-4570-a58c-3d37321e03c6" />
-<img width="653" height="452" alt="image" src="https://github.com/user-attachments/assets/e83d1e11-ef1b-4a23-a2e9-a6a741a493a8" />
+<img width="1072" height="718" alt="image" src="https://github.com/user-attachments/assets/0edac078-667c-435c-b349-1a691dec5efe" />
+<img width="943" height="642" alt="image" src="https://github.com/user-attachments/assets/e15b5c37-fde4-4ed6-8367-fe9b5169647f" />
+
 
 
 ## Result:
