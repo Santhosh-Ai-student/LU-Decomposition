@@ -8,11 +8,11 @@ To write a program to find the LU Decomposition of a matrix.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-Start the program
-Import the necessary libraries(numpy,scipy.linalg)
-Define the matrix using numpy
-Use lu(),lu_solve(),lu_factor() to get the solutions
-End the program
+## Step1:Start the program
+## Step2:Import the necessary libraries(numpy,scipy.linalg)
+## Step3:Define the matrix using numpy
+## Step4:Use lu(),lu_solve(),lu_factor() to get the solutions
+## Step5:End the program
 
 ## Program:
 (i) To find the L and U matrix
